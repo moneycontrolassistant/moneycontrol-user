@@ -49,8 +49,8 @@
       </div>
 
       <div class="flex bg-slate-950 p-1 rounded-xl mb-5 border border-slate-800">
-        <button id="tabLoginBtn" onclick="switchAuthTab('login')" class="flex-1 py-2 text-xs font-semibold rounded-lg bg-emerald-600 text-white transition">Masuk (Login)</button>
-        <button id="tabRegBtn" onclick="switchAuthTab('register')" class="flex-1 py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition">Daftar Akun Baru</button>
+        <button id="tabLoginBtn" type="button" onclick="switchAuthTab('login')" class="flex-1 py-2 text-xs font-semibold rounded-lg bg-emerald-600 text-white transition">Masuk (Login)</button>
+        <button id="tabRegBtn" type="button" onclick="switchAuthTab('register')" class="flex-1 py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition">Daftar Akun Baru</button>
       </div>
 
       <!-- Form Login -->
@@ -112,8 +112,8 @@
         <a id="headerWaBotBtn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white shadow-sm transition">
           <span>💬 Chat WA Bot</span>
         </a>
-        <button onclick="loadUserData()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-200 transition">↻ Segarkan Data WA</button>
-        <button onclick="logout()" class="px-3 py-2 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/30 text-xs font-medium text-rose-400 transition">Keluar</button>
+        <button type="button" onclick="loadUserData()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-200 transition">↻ Segarkan Data WA</button>
+        <button type="button" onclick="logout()" class="px-3 py-2 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/30 text-xs font-medium text-rose-400 transition">Keluar</button>
       </div>
     </header>
 
@@ -451,7 +451,7 @@
             <td class="py-2.5 px-3 text-slate-400">${tx.note || "-"}</td>
             <td class="py-2.5 px-3 text-right font-semibold ${tx.type === 'income' ? 'text-emerald-400' : 'text-slate-100'}">${formatRp(amt)}</td>
             <td class="py-2.5 px-3 text-right">
-              <button onclick="deleteTx('${tx.id}')" class="text-rose-400 hover:underline">Hapus</button>
+              <button type="button" onclick="deleteTx('${tx.id}')" class="text-rose-400 hover:underline">Hapus</button>
             </td>
           </tr>
         `;
